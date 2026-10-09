@@ -19,6 +19,8 @@ Below is an example template:
 #include <vector>
 
 int main() {
+    loadConfig(); // load the config.toml
+
     // TradeApi reads prices.back() as "the price right now", so this vector only
     // ever holds the bar being processed. indicator history is kept separately
     std::vector<double> prices;
